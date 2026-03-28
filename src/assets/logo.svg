@@ -1,0 +1,5 @@
+<svg width="150" height="50" viewBox="0 0 150 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 10L25 40L40 10H10Z" fill="#ff4c60"/>
+  <text x="50" y="35" fill="white" font-family="Arial, sans-serif" font-weight="bold" font-size="28">ictim</text>
+  <path d="M10 10L17.5 25L25 10H10Z" fill="white" opacity="0.3"/>
+</svg>
